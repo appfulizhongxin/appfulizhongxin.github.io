@@ -51,6 +51,7 @@ for(var i =0;i<urls.length*3;i++){
 }
 
 var otherUrls = [
+	'https://appfulizhongxin.pages.dev/',
 	'https://appfulizhongxin.github.io/',
 ];
 var foreverUrls = [
