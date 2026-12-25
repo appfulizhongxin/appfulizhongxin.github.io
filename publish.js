@@ -2,22 +2,22 @@ const apps = [
   [
     "Pornhub免费版",
     "phob1.cc",
-    "13a7b.xuoycvrihh.cc",
+    "7d1ecf.ofxpoayd.cc ",
     "26de38.axvzsccazr.cc",
     "702fc.ohlixyrmdv.cc",
     "c640.acmwtnlauug.cc",
-    "7adfa0.nhjjjamxci.cc",
+    "a425e4.qgrnwsug.cc",
     "c1004.smpkhrytts.cc"
   ],
   [
     "91成人短剧",
     "p1.51tkpj.com",
     "2f059a.nwimtlbnoj.cc",
-    "01aa9.huysnqlnxzh.cc",
-    "c887d2.gkggviakjzg.cc",
+    "e2ad7.xvyqencnq.cc",
+    "15d8.rdwlbffz.cc",
     "85d79.puqyiinvmq.cc",
-    "f8d770.cvjloieuti.cc",
-    "f9fe.foweyzfmbsz.cc"
+    "54d1.dtrookabp.cc",
+    "7df9bd.krayzgif.cc"
   ]
 ];
 const mirrors = ["appfulizhongxin.github.io","appfulizhongxin.pages.dev"];
